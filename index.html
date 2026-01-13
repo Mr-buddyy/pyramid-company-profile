@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minimarket Pyramid - Belanja Praktis & Terpercaya</title>
+    <meta name="description" content="Minimarket Pyramid - Belanja Praktis, Lengkap, dan Terpercaya. Bahan segar, harga terjangkau, dan pelayanan ramah.">
+    <meta name="keywords" content="minimarket, belanja, sembako, murah, pyramid, supermarket, bahan segar">
+    <meta name="author" content="Minimarket Pyramid">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="/logo.png">
+    <script type="module" src="/src/main.js"></script>
+</head>
+<body class="antialiased overflow-x-hidden font-inter flex flex-col min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-slate-900/80 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <img src="/logo.png" alt="Logo" class="h-10 w-10 object-contain drop-shadow-[0_0_10px_rgba(6,182,212,0.5)]">
+                    <span class="text-xl font-bold tracking-wider text-white">MINIMARKET <span class="text-cyan-400">PYRAMID</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="text-gray-300 hover:text-white hover:bg-white/10 px-3 py-2 rounded-md text-sm font-medium transition-all">Home</a>
+                        <a href="#about" class="text-gray-300 hover:text-white hover:bg-white/10 px-3 py-2 rounded-md text-sm font-medium transition-all">Tentang Kami</a>
+                        <a href="#services" class="text-gray-300 hover:text-white hover:bg-white/10 px-3 py-2 rounded-md text-sm font-medium transition-all">Layanan</a>
+                        <a href="#gallery" class="text-gray-300 hover:text-white hover:bg-white/10 px-3 py-2 rounded-md text-sm font-medium transition-all">Galeri</a>
+                        <a href="#contact" class="px-4 py-2 rounded-full glass-button text-sm font-bold">Kontak</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button id="menu-btn" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-gray-800 focus:ring-white">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900/90 backdrop-blur-xl absolute w-full border-b border-white/10">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-white/10">Home</a>
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-white/10">Tentang Kami</a>
+                <a href="#services" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-white/10">Layanan</a>
+                <a href="#gallery" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-white/10">Galeri</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-cyan-400 hover:text-white hover:bg-white/10">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+        <div class="absolute inset-0 z-0">
+            <img src="/hero_bg.png" alt="Background" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-slate-900/60 mix-blend-multiply"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/50 to-transparent"></div>
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="glass-panel p-8 md:p-12 max-w-4xl mx-auto animate-fade-in-up">
+                <div class="flex justify-center mb-6">
+                     <img src="/logo.png" alt="Logo" class="h-28 w-28 object-contain drop-shadow-[0_0_25px_rgba(6,182,212,0.6)] animate-float">
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold tracking-tight mb-4 text-white drop-shadow-lg">
+                    Selamat Datang di <br/>
+                    <span class="gradient-text">MINIMARKET PYRAMID</span>
+                </h1>
+                <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-200 text-glow">
+                    Belanja Praktis, Lengkap, dan Terpercaya. Solusi kebutuhan harian keluarga Anda dengan harga terbaik.
+                </p>
+                <div class="mt-8 flex justify-center gap-4 flex-wrap">
+                    <a href="#services" class="glass-button text-lg font-semibold transform hover:scale-105 transition-transform">
+                        Mulai Belanja
+                    </a>
+                    <a href="#contact" class="px-6 py-2 rounded-full border border-white/30 hover:bg-white/10 transition-all text-white font-medium backdrop-blur-sm hover:border-white/50">
+                        Lokasi Kami
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="glass-panel p-8 transform hover:scale-[1.01] transition-all duration-300">
+                    <h2 class="text-3xl font-bold mb-6 text-white"><span class="text-cyan-400">Tentang</span> Kami</h2>
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        Minimarket Pyramid hadir untuk memenuhi kebutuhan sehari-hari masyarakat dengan konsep belanja yang modern, bersih, dan nyaman. Kami berkomitmen untuk menyediakan produk berkualitas tinggi dengan harga yang kompetitif.
+                    </p>
+                    <div class="space-y-4 mt-6">
+                        <div class="flex items-start gap-3">
+                            <div class="bg-cyan-500/20 p-2 rounded-lg text-cyan-400">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-white">Visi</h3>
+                                <p class="text-sm text-gray-400">Menjadi jaringan minimarket terpercaya pilihan keluarga Indonesia.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="bg-purple-500/20 p-2 rounded-lg text-purple-400">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-white">Misi</h3>
+                                <p class="text-sm text-gray-400">Memberikan pelayanan ramah dan produk segar setiap hari.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-cyan-400 to-purple-600 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
+                    <img src="/gallery1.png" alt="Interior Toko" class="relative rounded-2xl shadow-2xl w-full object-cover h-[400px]">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 relative bg-slate-800/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Layanan & Keunggulan</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Kenapa memilih belanja di Minimarket Pyramid?</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div class="glass-card p-6 text-center">
+                    <div class="w-16 h-16 mx-auto bg-green-500/20 rounded-full flex items-center justify-center mb-4 text-green-400">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-2">Bahan Segar</h3>
+                    <p class="text-gray-400 text-sm">Buah, sayur, dan daging segar dipasok langsung setiap hari.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="glass-card p-6 text-center">
+                    <div class="w-16 h-16 mx-auto bg-blue-500/20 rounded-full flex items-center justify-center mb-4 text-blue-400">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-2">Kebutuhan Harian</h3>
+                    <p class="text-gray-400 text-sm">Lengkap mulai dari sembako, minuman, hingga perlengkapan rumah.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="glass-card p-6 text-center">
+                    <div class="w-16 h-16 mx-auto bg-yellow-500/20 rounded-full flex items-center justify-center mb-4 text-yellow-400">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-2">Harga Terjangkau</h3>
+                    <p class="text-gray-400 text-sm">Harga bersaing dengan banyak promo dan diskon mingguan.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="glass-card p-6 text-center">
+                    <div class="w-16 h-16 mx-auto bg-pink-500/20 rounded-full flex items-center justify-center mb-4 text-pink-400">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-2">Pelayanan Ramah</h3>
+                    <p class="text-gray-400 text-sm">Staf kami siap membantu menemukan kebutuhan Anda dengan senyum.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+             <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Galeri Toko</h2>
+                <p class="text-gray-400">Intip suasana nyaman berbelanja di tempat kami.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="group relative overflow-hidden rounded-2xl glass-panel p-2">
+                    <img src="/gallery1.png" alt="Interior Rak" class="w-full h-64 object-cover rounded-xl transform group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <span class="text-white font-medium">Lorong Produk Rapi & Bersih</span>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl glass-panel p-2">
+                    <img src="/gallery2.png" alt="Produk Segar" class="w-full h-64 object-cover rounded-xl transform group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <span class="text-white font-medium">Area Buah & Sayur Segar</span>
+                    </div>
+                </div>
+                 <div class="group relative overflow-hidden rounded-2xl glass-panel p-2">
+                    <img src="/gallery3.png" alt="Area Kasir" class="w-full h-64 object-cover rounded-xl transform group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <span class="text-white font-medium">Pelayanan Cepat di Kasir</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info / Contact Section -->
+    <section id="contact" class="py-20 relative bg-slate-800/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="glass-panel p-8 md:p-12">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <div>
+                        <h2 class="text-3xl font-bold text-white mb-6">Kunjungi Kami</h2>
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4">
+                                <div class="bg-cyan-500/20 p-3 rounded-full text-cyan-400">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                </div>
+                                <div>
+                                    <h4 class="text-lg font-semibold text-white">Alamat</h4>
+                                    <p class="text-gray-400">Jl. Raya Sukses No. 88, Kawasan Bisnis Central Park, Jakarta Selatan 12345</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="bg-cyan-500/20 p-3 rounded-full text-cyan-400">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                </div>
+                                <div>
+                                    <h4 class="text-lg font-semibold text-white">Jam Operasional</h4>
+                                    <p class="text-gray-400">Setiap Hari: 07.00 - 22.00 WIB</p>
+                                </div>
+                            </div>
+                             <div class="flex items-start gap-4">
+                                <div class="bg-cyan-500/20 p-3 rounded-full text-cyan-400">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                                </div>
+                                <div>
+                                    <h4 class="text-lg font-semibold text-white">Kontak</h4>
+                                    <p class="text-gray-400">WA: 0812-3456-7890 (Layanan Pelanggan)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="glass-card overflow-hidden h-64 md:h-full min-h-[300px] relative rounded-xl">
+                        <!-- Pseudo map implementation for aesthetics -->
+                        <div class="absolute inset-0 bg-slate-700 flex items-center justify-center">
+                            <span class="text-gray-500 font-medium">Peta Lokasi (Google Maps)</span>
+                            <div class="absolute inset-0 opacity-30" style="background-image: repeating-linear-gradient(45deg, transparent 0, transparent 20px, #000 20px, #000 40px);"></div>
+                        </div>
+                         <div class="absolute bottom-4 left-4 bg-white p-3 rounded-lg shadow-lg">
+                            <span class="text-xs font-bold text-slate-900 block">Minimarket Pyramid</span>
+                             <span class="text-[10px] text-slate-600 block">Jl. Raya Sukses No. 88</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 border-t border-white/10 pt-12 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                 <div class="flex items-center gap-2 mb-4 md:mb-0">
+                    <img src="/logo.png" alt="Logo" class="h-8 w-8 opacity-80">
+                    <span class="text-lg font-bold text-gray-300">MINIMARKET PYRAMID</span>
+                </div>
+                <div class="flex space-x-6 text-gray-400">
+                    <a href="#" class="hover:text-cyan-400 transition">Instagram</a>
+                    <a href="#" class="hover:text-cyan-400 transition">Facebook</a>
+                    <a href="#" class="hover:text-cyan-400 transition">Twitter</a>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-slate-800 text-center text-sm text-gray-500">
+                &copy; 2026 Minimarket Pyramid. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
